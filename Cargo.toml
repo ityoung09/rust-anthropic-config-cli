@@ -1,0 +1,12 @@
+[package]
+name = "anthropic-config"
+version = "0.1.0"
+edition = "2024"
+description = "CLI tool for managing Anthropic API configuration"
+authors = ["weirdloop9 <weic8247@gmail.com>"]
+
+[[bin]]
+name = "anthropic-config"
+path = "src/main.rs"
+
+[dependencies]
